@@ -64,10 +64,10 @@
         [:span.skill "node"] [:span.skill "git"]] [:br]
        [:label "Confident in:"]
        [:span.skills [:span.skill "go"] [:span.skill "clojure"]
-        [:span.skill "sql"]] [:br] [:label "Some skills.:"]
+        [:span.skill "sql"] [:span.skill "react"]] [:br] [:label "Some skills.:"]
        [:span.skills [:span.skill "python"] [:span.skill "rust"] [:span.skill "docker"]
         [:span.skill "kubernetes"] [:span.skill "postgres"] [:span.skill "mongo"]
-        [:span.skill "react"] [:span.skill "sveltekit"] [:span.skill "oauth"]
+         [:span.skill "sveltekit"] [:span.skill "oauth"]
         [:span.skill "olap"]]]
       [:div.photo [:iframe.tui-bg-orange-white {:src "assets/me.html"}]]]
      [:section.summary.tui-window
