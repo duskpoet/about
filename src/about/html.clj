@@ -73,7 +73,7 @@
      [:section.summary.tui-window
       [:fieldset.tui-fieldset [:legend "Summary"]
        [:p.description
-        "Full-stack engineer with over 13 years of experience building developer platforms, cloud infrastructure, and AI-integrated software, with a focus on product growth. Works across system design and hands-on implementation, owning features end-to-end from frontend to infrastructure and taking products from MVP to production."]]]
+        "Full-stack engineer with over 13 years of experience building developer platforms, cloud infrastructure, and AI-integrated software, with a focus on product growth. Works across system design and hands-on implementation, owning features end-to-end from frontend to infrastructure and taking products from idea to MVP to production."]]]
      [:section.job-exp.tui-window
       [:fieldset.tui-fieldset [:legend "Job experience"] [:p.timeline-now "Now"]
        (job "ArchetypeAI" "Software engineer" "Dec 2025"
