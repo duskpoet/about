@@ -61,7 +61,7 @@
        [:span.value AGE] [:br] [:label "Based.......:"] [:span.value "Cambridge, UK"]
        [:br] [:label "Main skills.:"]
        [:span.skills [:span.skill "claude"] [:span.skill "typescript" [:span.skill-js "java"]]
-        [:span.skill "node"] [:span.skill "git"]] [:br]
+        [:span.skill "node"] [:span.skill "web"]] [:br]
        [:label "Confident in:"]
        [:span.skills [:span.skill "go"] [:span.skill "clojure"]
         [:span.skill "sql"] [:span.skill "react"]] [:br] [:label "Some skills.:"]
